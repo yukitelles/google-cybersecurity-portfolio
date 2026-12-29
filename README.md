@@ -1,24 +1,25 @@
 # Google Cybersecurity Professional Certificate
 
-Este repositório reúne atividades práticas desenvolvidas durante o Google Cybersecurity Professional Certificate, com foco em fundamentos de segurança da informação, análise de incidentes, redes e identificação de ameaças.
+Este repositório reúne atividades práticas desenvolvidas durante o **Google Cybersecurity Professional Certificate**, com foco em fundamentos de segurança da informação, análise de incidentes, redes e identificação de ameaças.
 
 ## Atividades desenvolvidas
 
-### 01. Brute Force Attack – Security Incident Report
+### 01. Ataque de Força Bruta — Relatório de Incidente
 
-Análise de um incidente de segurança envolvendo o comprometimento de um servidor web por meio de um ataque de força bruta.
+Análise de um incidente simulado envolvendo o comprometimento de um site por meio de tentativas repetidas de autenticação contra uma conta administrativa.
 
 **Principais conceitos abordados:**
-- Brute Force Attack
-- Protocolos DNS, HTTP e TCP
-- Análise de incidentes
-- Distribuição de malware
-- Medidas de mitigação e prevenção
+- Ataque de força bruta (*Brute Force Attack*);
+- Protocolos DNS, HTTP e TCP;
+- Análise de tráfego de rede;
+- Comprometimento de site e redirecionamento malicioso;
+- Documentação de incidentes;
+- Política de bloqueio de conta como medida de mitigação.
 
-**Atividade:** [Acessar documentação](brute-force-attack/)
+**Documentação:** [Acessar a atividade](brute-force-attack/)
 
 ## Objetivo do repositório
 
-Documentar conhecimentos adquiridos durante a formação, registrar atividades práticas e demonstrar a aplicação dos conceitos de cybersecurity em cenários simulados.
+Registrar atividades práticas, consolidar os conhecimentos adquiridos durante a formação e demonstrar a aplicação de conceitos de cybersecurity em cenários educacionais.
 
-*Os cenários apresentados possuem finalidade exclusivamente educacional.*
+*Os cenários apresentados possuem finalidade exclusivamente educacional e foram desenvolvidos em ambiente simulado.*
